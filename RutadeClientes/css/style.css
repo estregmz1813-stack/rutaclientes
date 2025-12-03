@@ -1,0 +1,59 @@
+body {
+font-family: Arial, sans-serif;
+background: #f3eaff;
+margin: 0;
+padding: 0;
+}
+h1 {
+text-align: center;
+padding: 20px;
+color: #5a2ea6;
+}
+.container {
+display: flex;
+justify-content: space-around;
+padding: 20px;
+}
+.clientes {
+width: 30%;
+background: white;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.clientes h2 {
+color: #6926d9;
+}
+.cliente {
+background: #f2e5ff;
+border-left: 6px solid #8a3af0;
+padding: 15px;
+margin-bottom: 15px;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.3s;
+}
+.cliente:hover {
+background: #e6d1ff;
+}
+#map {
+width: 600px;
+height: 400px;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn-clear {
+background: #8a3af0;
+color: white;
+padding: 10px 15px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+margin-top: 10px;
+}
+.btn-clear:hover {
+background: #6f2ab8;
+}
+ul li {
+background: #e9d7ff;
+}
